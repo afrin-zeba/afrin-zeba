@@ -8,7 +8,6 @@ I build production ready AI systems, drawing on 5+ years of DevOps experience.
 - 🤖 **Focus areas:** RAG, MCP, LLM fine-tuning, harness engineering, loop engineering, prompt engineering
 - 📊 **Evals first:** I measure performance before I ship
 - ⚙️ **Background:** 5+ years in DevOps, so I care about automation, reliability and scale
-- 🐍 **Main language:** Python
 
 📫 Let's connect: https://www.linkedin.com/in/afrin-zeba
 ✍️ Read my thoughts: https://afrinzeba.substack.com/ 
