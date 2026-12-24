@@ -10,4 +10,5 @@ I build production ready AI systems, drawing on 5+ years of DevOps experience.
 - ⚙️ **Background:** 5+ years in DevOps, so I care about automation, reliability and scale
 
 📫 Let's connect: https://www.linkedin.com/in/afrin-zeba
+
 ✍️ Read my thoughts: https://afrinzeba.substack.com/ 
